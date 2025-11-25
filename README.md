@@ -1,6 +1,6 @@
-# Elucidra – Real-time AI Teaching Platform
+Real-time AI Teaching Platform
 
-**Elucidra** is a next-generation AI-powered learning platform that enables users to interact with intelligent virtual tutors in real time. Designed for students, lifelong learners, and educators, Elucidra offers a seamless, modern educational experience through personalized AI companions, voice and chat interaction, and rich progress tracking—all in a beautiful, responsive UI.
+This is a next-generation AI-powered learning platform that enables users to interact with intelligent virtual tutors in real time. Designed for students, lifelong learners, and educators, It offers a seamless, modern educational experience through personalized AI companions, voice and chat interaction, and rich progress tracking—all in a beautiful, responsive UI.
 
 ---
 
@@ -11,7 +11,7 @@
 - **Session History & Recaps**: Every learning session is automatically saved. Review past conversations, receive session recaps, and track your learning journey over time.
 - **Progress Tracking**: Visualize your achievements, monitor your activity, and receive personalized recommendations to help you grow.
 - **Modern UI/UX**: Enjoy a clean, accessible, and visually appealing interface with a light orange theme, large logo, and responsive design for all devices.
-- **Testimonials**: Real user stories from students, educators, and lifelong learners highlight the impact and versatility of Elucidra.
+- **Testimonials**: Real user stories from students, educators, and lifelong learners highlight the impact and versatility of AI SaaS.
 - **Customizable Landing Page**: The landing page features a hero section, feature highlights, plan comparison, testimonials, and a branded footer—all easily editable in a single file.
 
 ---
@@ -124,23 +124,6 @@ my-app/
 - **Assets**: All branding and images in `/public/images/`
 - **Testing & Monitoring**: (Optional) Sentry integration for error monitoring
 
----
-
-## 🧑‍💻 Local Development
-
-1. **Install dependencies:**
-   ```sh
-   npm install
-   ```
-2. **Start the development server:**
-   ```sh
-   npm run dev
-   ```
-3. **Open your browser:**
-   Visit [http://localhost:3000](http://localhost:3000)
-
----
-
 ## 🚀 Deployment
 
 The easiest way to deploy Elucidra is with [Vercel](https://vercel.com/):
@@ -149,10 +132,6 @@ The easiest way to deploy Elucidra is with [Vercel](https://vercel.com/):
 2. Go to [vercel.com/new](https://vercel.com/new) and import your project.
 3. Set up environment variables for Clerk and any other providers as needed.
 4. Click **Deploy** and your app will be live in minutes!
-
-For more details, see the [Vercel Next.js deployment guide](https://vercel.com/docs/concepts/projects/overview).
-
----
 
 ## 🌐 Useful Links
 
@@ -183,8 +162,3 @@ For more details, see the [Vercel Next.js deployment guide](https://vercel.com/d
 - **Localization**: Add support for multiple languages and regions.
 - **Offline Mode**: Allow limited use without an internet connection.
 - **Custom Themes**: Let users personalize the app's appearance.
-
----
-
-## 📄 License 
-MIT License (https://github.com/StackedArchitect/SaaS-App/blob/main/LICENSE)
